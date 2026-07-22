@@ -1,0 +1,33 @@
+{
+  "name": "site2tokens",
+  "version": "0.1.0",
+  "description": "Extrai tokens de design (cores, fontes, spacing, radius, shadow) de qualquer site público e gera tokens.json + tokens.css. Depende só do Playwright.",
+  "type": "module",
+  "bin": {
+    "site2tokens": "./site2tokens.mjs"
+  },
+  "exports": "./site2tokens.mjs",
+  "files": [
+    "site2tokens.mjs"
+  ],
+  "scripts": {
+    "test": "node site2tokens.mjs --self-check"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
+  },
+  "keywords": [
+    "design-tokens",
+    "design-system",
+    "css-variables",
+    "color-extraction",
+    "typography",
+    "playwright",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "Raimundo Junior"
+}
